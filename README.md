@@ -1,28 +1,80 @@
-<p align="center">
-  <img src="banner.png" alt="Raptor banner" width="100%">
-</p>
+# CODESYNTAX
 
-<h1 align="center">Raptor</h1>
+### Security Research · Bug Bounty · Security Automation
 
-<p align="center">
-  <strong>Cybersecurity Researcher &amp; Bug Bounty Hunter</strong><br>
-  <code>codesyntax</code> · <code>Codesyntax97</code>
-</p>
+> Think Beyond Security. Understand the System. Find the Flaws.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Bugcrowd-Bug%20Bounty%20Hunter-0d1117?style=flat-square&logo=bugcrowd&logoColor=white" alt="Bugcrowd">
-  <a href="https://github.com/Codesyntax97"><img src="https://img.shields.io/badge/GitHub-Codesyntax97-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
+CODESYNTAX is a technical security research identity focused on understanding application architectures, analyzing implementation weaknesses, and exploring security vulnerabilities across modern web technologies and APIs.
 
-<p align="center">Bug bounty hunter | Building Hunter, an autonomous bug-hunting agent</p>
+The objective is not simply to identify vulnerabilities, but to understand how systems are designed, how their components interact, and how implementation flaws can introduce security risks.
 
 ---
 
-## Profile Overview
+## Areas of Focus
 
-| Area | Details |
-| --- | --- |
-| **Specialties** | Web/API Security · Access Control · Auth/Session · Injection Chains |
-| **Hunting** | Bugcrowd |
-| **Project** | Hunter — autonomous bug-hunting agent |
-| **Tools** | Burp Suite · Playwright · Python · OpenCode |
+| Domain | Focus |
+|---|---|
+| Web Security | Application security analysis and vulnerability research |
+| API Security | API architecture, endpoint analysis, and security testing |
+| Authentication | Authentication mechanisms and implementation weaknesses |
+| Authorization | Access control, permission boundaries, and privilege validation |
+| Reconnaissance | Attack surface discovery and asset mapping |
+| Vulnerability Research | Technical investigation and root cause analysis |
+| Security Automation | Automation for security research and testing workflows |
+
+## Research Methodology
+
+CODESYNTAX follows a structured research approach:
+
+```text
+OBSERVE
+   ↓
+ANALYZE
+   ↓
+HYPOTHESIZE
+   ↓
+EXECUTE
+   ↓
+VALIDATE
+```
+
+- **Observe** — Understand the target architecture and identify potential attack surfaces.
+- **Analyze** — Examine application behavior, technical foundations, and implementation logic.
+- **Hypothesize** — Develop security hypotheses based on observable evidence.
+- **Execute** — Perform controlled security testing and validate potential weaknesses.
+- **Validate** — Confirm findings, assess impact, and investigate root causes.
+
+## Technical Interests
+
+- Web Application Security
+- API Security Assessment
+- Authentication & Authorization
+- Attack Surface Reconnaissance
+- Vulnerability Discovery
+- Security Testing Automation
+- Application Architecture Analysis
+- Software Implementation Flaws
+
+## Research Principles
+
+- Evidence-driven investigation.
+- Technical accuracy over assumptions.
+- Understanding root causes rather than symptoms.
+- Reproducible testing and validation.
+- Responsible vulnerability disclosure.
+- Authorized security testing only.
+
+## Philosophy
+
+Security research goes beyond identifying vulnerabilities.
+
+It requires understanding the underlying technology, examining how individual components interact, and recognizing the implementation flaws that may compromise an application's security.
+
+**Understand the architecture. Challenge the assumptions. Validate the weaknesses.**
+
+---
+
+<p align="center">
+  <strong>CODESYNTAX</strong><br>
+  <sub>Observe. Analyze. Hypothesize. Execute. Validate.</sub>
+</p>
