@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Codesyntax97/Codesyntax97/main/banner.png?v=3" alt="CODESYNTAX banner" width=100%>
+<img src="https://raw.githubusercontent.com/Codesyntax97/Codesyntax97/main/banner.png?v=34" alt="CODESYNTAX banner" width=100%>
 
 # CODESYNTAX
 
