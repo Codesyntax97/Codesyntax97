@@ -1,7 +1,5 @@
 <img src="https://raw.githubusercontent.com/Codesyntax97/Codesyntax97/main/banner.png?v=34" alt="CODESYNTAX banner" width=100%>
 
-# CODESYNTAX
-
 ### Security Research · Bug Bounty · Security Automation
 
 > Think Beyond Security. Understand the System. Find the Flaws.
