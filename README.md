@@ -1,3 +1,5 @@
+![CODESYNTAX banner](banner.png)
+
 # CODESYNTAX
 
 ### Security Research · Bug Bounty · Security Automation
