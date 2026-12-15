@@ -1,12 +1,23 @@
-- 👋 Hi, I’m @Codesyntax97
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Codesyntax97
 
-<!---
-Codesyntax97/Codesyntax97 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+```console
+$ whoami
+Codesyntax97
+```
+
+Bug bounty hunter. Builder of Hunter, an autonomous bug-hunting agent.
+
+## Focus
+
+- Web / API security
+- Access control
+- Auth / session
+- Injection chains
+
+## Project
+
+**Hunter** — a personal project: an autonomous bug-hunting agent.
+
+## Stack
+
+`Python` · `Burp Suite` · `Playwright` · `OpenCode`
