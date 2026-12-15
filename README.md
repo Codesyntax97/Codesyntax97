@@ -1,4 +1,4 @@
-![CODESYNTAX banner](banner.png)
+![CODESYNTAX banner](banner.png?v=3)
 
 # CODESYNTAX
 
