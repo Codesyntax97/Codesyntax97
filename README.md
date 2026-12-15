@@ -1,4 +1,4 @@
-![CODESYNTAX banner](banner.png?v=3)
+![CODESYNTAX banner](https://raw.githubusercontent.com/Codesyntax97/Codesyntax97/main/banner.png?v=3)
 
 # CODESYNTAX
 
